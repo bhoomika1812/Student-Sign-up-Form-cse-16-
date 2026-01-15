@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Sign-up Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="heading">Student Sign-up Form</h2>
+
+<div class="container">
+    <form>
+
+        <label>Full name</label>
+        <input type="text" placeholder="e.g. Priya Sharma" required>
+
+        <label>Email address</label>
+        <input type="email" placeholder="example@mail.com" required>
+
+        <label>Age</label>
+        <input type="number" placeholder="Your age" minage="6" required>
+
+        <label>Create password</label>
+        <input type="number" placeholder="Your age" min="6" required>
+
+        <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" name="gender"> Female<br>
+            <input type="radio" name="gender"> Male<br>
+            <input type="radio" name="gender"> Other
+        </fieldset>
+
+        <fieldset>
+            <legend>Interests (choose all that apply)</legend>
+            <input type="checkbox"> Studying<br>
+            <input type="checkbox"> Drawing<br>
+            <input type="checkbox"> Sports
+        </fieldset>
+        
+
+        <label>Class / Grade</label>
+        <select required>
+            <option value="">Select grade</option>
+            <option>Grade 1</option>
+            <option>Grade 2</option>
+            <option>Grade 3</option>
+            <option>Grade 4</option>
+            <option>Grade 5</option>
+        </select>
+
+        <label>Tell us (one line) about yourself</label>
+        <textarea placeholder="Briefly describe yourself"></textarea>
+
+        <p class="note">Fields marked with * are required.</p>
+
+        <div class="btns">
+            <button type="submit" class="submit">Submit</button>
+            <button type="reset" class="reset">Reset</button>
+        </div>
+
+    </form>
+</div>
+
+<p class="footer">Open this file in a browser to fill your details..</p>
+
+</body>
+</html>
